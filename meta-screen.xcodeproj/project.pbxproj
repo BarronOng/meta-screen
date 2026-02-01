@@ -6,11 +6,27 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		937B7ECD2F2E496100EAC1DF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 93BD24A52F2E35B000832246 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 93BD24AC2F2E35B000832246;
+			remoteInfo = "meta-screen";
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
+		937B7EC92F2E496100EAC1DF /* meta-screenTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "meta-screenTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		93BD24AD2F2E35B000832246 /* meta-screen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "meta-screen.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		937B7ECA2F2E496100EAC1DF /* meta-screenTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "meta-screenTests";
+			sourceTree = "<group>";
+		};
 		93BD24AF2F2E35B000832246 /* meta-screen */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "meta-screen";
@@ -19,6 +35,13 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		937B7EC62F2E496100EAC1DF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		93BD24AA2F2E35B000832246 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -33,6 +56,7 @@
 			isa = PBXGroup;
 			children = (
 				93BD24AF2F2E35B000832246 /* meta-screen */,
+				937B7ECA2F2E496100EAC1DF /* meta-screenTests */,
 				93BD24AE2F2E35B000832246 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +65,7 @@
 			isa = PBXGroup;
 			children = (
 				93BD24AD2F2E35B000832246 /* meta-screen.app */,
+				937B7EC92F2E496100EAC1DF /* meta-screenTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,6 +73,29 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		937B7EC82F2E496100EAC1DF /* meta-screenTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 937B7ECF2F2E496100EAC1DF /* Build configuration list for PBXNativeTarget "meta-screenTests" */;
+			buildPhases = (
+				937B7EC52F2E496100EAC1DF /* Sources */,
+				937B7EC62F2E496100EAC1DF /* Frameworks */,
+				937B7EC72F2E496100EAC1DF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				937B7ECE2F2E496100EAC1DF /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				937B7ECA2F2E496100EAC1DF /* meta-screenTests */,
+			);
+			name = "meta-screenTests";
+			packageProductDependencies = (
+			);
+			productName = "meta-screenTests";
+			productReference = 937B7EC92F2E496100EAC1DF /* meta-screenTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		93BD24AC2F2E35B000832246 /* meta-screen */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 93BD24B82F2E35B100832246 /* Build configuration list for PBXNativeTarget "meta-screen" */;
@@ -80,6 +128,10 @@
 				LastSwiftUpdateCheck = 2620;
 				LastUpgradeCheck = 2620;
 				TargetAttributes = {
+					937B7EC82F2E496100EAC1DF = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 93BD24AC2F2E35B000832246;
+					};
 					93BD24AC2F2E35B000832246 = {
 						CreatedOnToolsVersion = 26.2;
 					};
@@ -100,11 +152,19 @@
 			projectRoot = "";
 			targets = (
 				93BD24AC2F2E35B000832246 /* meta-screen */,
+				937B7EC82F2E496100EAC1DF /* meta-screenTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		937B7EC72F2E496100EAC1DF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		93BD24AB2F2E35B000832246 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -115,6 +175,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		937B7EC52F2E496100EAC1DF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		93BD24A92F2E35B000832246 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -124,7 +191,55 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		937B7ECE2F2E496100EAC1DF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 93BD24AC2F2E35B000832246 /* meta-screen */;
+			targetProxy = 937B7ECD2F2E496100EAC1DF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		937B7ED02F2E496100EAC1DF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HUHQBLKUWS;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "dragon-chaos.meta-screenTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/meta-screen.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/meta-screen";
+			};
+			name = Debug;
+		};
+		937B7ED12F2E496100EAC1DF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HUHQBLKUWS;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "dragon-chaos.meta-screenTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/meta-screen.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/meta-screen";
+			};
+			name = Release;
+		};
 		93BD24B62F2E35B100832246 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -256,8 +371,18 @@
 				DEVELOPMENT_TEAM = HUHQBLKUWS;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -288,8 +413,18 @@
 				DEVELOPMENT_TEAM = HUHQBLKUWS;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -312,6 +447,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		937B7ECF2F2E496100EAC1DF /* Build configuration list for PBXNativeTarget "meta-screenTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				937B7ED02F2E496100EAC1DF /* Debug */,
+				937B7ED12F2E496100EAC1DF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		93BD24A82F2E35B000832246 /* Build configuration list for PBXProject "meta-screen" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
